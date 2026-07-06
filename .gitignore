@@ -1,0 +1,9 @@
+﻿build/
+*.o
+*.exe
+*.swp
+.vscode/
+__pycache__/
+*.pyc
+.idea/
+edge_sense_demo.png
